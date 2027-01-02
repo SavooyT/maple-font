@@ -64,6 +64,7 @@
       "custom": []
     },
     "variable": false,
+    "narrow": true,
     "use_hinted": true
   }
 }
